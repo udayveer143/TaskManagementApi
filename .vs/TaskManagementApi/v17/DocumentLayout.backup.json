@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|e:\\bhavnacorp\\udayveersingh\\taskmanagementapi\\taskmanagementapi\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|solutionrelative:taskmanagementapi\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|e:\\bhavnacorp\\udayveersingh\\taskmanagementapi\\taskmanagementapi\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|solutionrelative:taskmanagementapi\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|e:\\bhavnacorp\\udayveersingh\\taskmanagementapi\\taskmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|solutionrelative:taskmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|e:\\bhavnacorp\\udayveersingh\\taskmanagementapi\\taskmanagementapi\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CF536AA-2B74-4ED7-9536-83FB0D4FAE2C}|TaskManagementApi\\TaskManagementApi.csproj|solutionrelative:taskmanagementapi\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagementApi\\Program.cs",
+              "ToolTip": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Program.cs",
+              "RelativeToolTip": "TaskManagementApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T02:59:15.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskManagementApi\\Controllers\\TasksController.cs",
+              "ToolTip": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskManagementApi\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T02:57:06.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagementApi\\Services\\TaskService.cs",
+              "ToolTip": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskManagementApi\\Services\\TaskService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:10:43.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Task.cs",
+              "DocumentMoniker": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "TaskManagementApi\\Models\\Task.cs",
+              "ToolTip": "E:\\BhavnaCorp\\UdayveerSingh\\TaskManagementApi\\TaskManagementApi\\Models\\Task.cs",
+              "RelativeToolTip": "TaskManagementApi\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:09:24.458Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
